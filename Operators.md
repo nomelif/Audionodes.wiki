@@ -1,5 +1,6 @@
 # Math
-_TODO: Image_
+
+![Image of the Math node](http://i.imgur.com/vLszepR.png)
 
 The Math-node computes a mathematical operation on any one or two signals. The currently supported operations are:
 
