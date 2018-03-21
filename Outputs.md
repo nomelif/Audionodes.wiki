@@ -3,8 +3,6 @@
 
 The sink outputs audio to a local audio server to be played. This node is essential to any Audionodes-network, since it allows you to actually hear your masterpiece.
 
-**There should only be one sink at any given time.** If sound abruptly stops, deleting and adding a new sink may fix the problem.
-
 ## Inputs
 1. The input signal to be played
 
